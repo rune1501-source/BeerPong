@@ -60,7 +60,7 @@ struct RechtlichesView: View {
                     VStack(alignment: .leading, spacing: 12) {
                         RechtAbsatz(
                             titel: "1. Verantwortlicher",
-                            text: "Rune Schilling\nKontakt ueber GitHub: github.com/runeschilling"
+                            text: "Rune Schilling\nKontakt ueber GitHub: github.com/rune1501-source"
                         )
 
                         RechtAbsatz(
@@ -113,11 +113,11 @@ struct RechtlichesView: View {
                             .font(.subheadline)
                             .foregroundStyle(.secondary)
 
-                        Link(destination: URL(string: "https://github.com/runeschilling/BeerPong")!) {
+                        Link(destination: URL(string: "https://github.com/rune1501-source/BeerPong")!) {
                             HStack {
                                 Image(systemName: "chevron.left.forwardslash.chevron.right")
                                     .foregroundStyle(.orange)
-                                Text("github.com/runeschilling/BeerPong")
+                                Text("github.com/rune1501-source/BeerPong")
                                     .font(.subheadline)
                                 Spacer()
                                 Image(systemName: "arrow.up.right.square")

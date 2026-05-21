@@ -137,7 +137,7 @@ struct ProfileView: View {
                     }
                 }
 
-                Link(destination: URL(string: "https://github.com/runeschilling/BeerPong")!) {
+                Link(destination: URL(string: "https://github.com/rune1501-source/BeerPong")!) {
                     HStack {
                         Image(systemName: "link")
                             .foregroundStyle(.orange)
